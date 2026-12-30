@@ -1,0 +1,6 @@
+{
+  "name": "Zarka Atelier",
+  "description": "Luxury Pakistani 3D clothing storefront featuring interactive 3D garment inspection, signature paper burn transitions, and Cash on Delivery checkout in PKR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
